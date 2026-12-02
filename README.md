@@ -1,7 +1,7 @@
 ### Thank you to our sponsors!
  * [Cold War 2™](https://ColdWar2.org/)
  * [Ai Lives Don't Matter™](https://AiLivesDontMatter.com/)
- * [Angel Empire™](https://AngelEmpire.com/)
+ * [Angel Empire™](https://AngelEmpire.org/)
  * [SLOP CITY™](https://SLOPCITY.org/)
  * [Digilore™](https://apps.apple.com/us/app/digilore-podcast-app/id6633130387)
 
