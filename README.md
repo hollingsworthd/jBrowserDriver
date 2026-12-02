@@ -3,7 +3,7 @@
  * [Ai Lives Don't Matter™](https://AiLivesDontMatter.com/)
  * [Angel Empire™](https://AngelEmpire.org/)
  * [SLOP CITY™](https://SLOPCITY.org/)
- * [Digilore™](https://apps.apple.com/us/app/digilore-podcast-app/id6633130387)
+ * [Digilore™](https://Digilore.org)
 
 # jBrowserDriver
 A programmable, embeddable web browser driver compatible with the Selenium WebDriver spec -- headless, WebKit-based, pure Java
